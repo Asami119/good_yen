@@ -9,7 +9,7 @@
     <h5 class="align_center">きろく ふぉーむ</h5>
     <%= render partial: 'kana_form', locals: { post: @post } %>
     <div class="heading-name">
-      <h5 class="set-margin"><%= current_user.nickname %>さんの きろく（<%= Time.now.month %>がつ）</h5>
+      <h5 class="set-margin"><%= current_user.nickname %>さんの きろく（<%= Time.zone.now.month %>がつ）</h5>
     </div>
     <ul class="messages">
       <li class="heading-name-line"><li>

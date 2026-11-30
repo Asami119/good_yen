@@ -7,7 +7,7 @@ class Post < ApplicationRecord
 
   def self.search_month(current_user_id)
     posts = Post.where(user_id: current_user_id).where(
-      date_of_post: Time.now.all_month
+      date_of_post: Time.zone.now.all_month
     ).order(date_of_post: :DESC, created_at: :DESC)
     monthly_price_sum = posts.sum(:price)
     monthly_post_count = posts.count
